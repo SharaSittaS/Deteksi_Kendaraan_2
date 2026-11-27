@@ -16,7 +16,12 @@ st.set_page_config(page_title="Vehicle Detector", page_icon="🚗", layout="wide
 BG, CARD, LINE = "#0B1220", "#131C2F", "#243049"
 TEXT, MUTED, ACCENT = "#E8EDF5", "#8A97AD", "#F59E0B"
 PALETTE = ["#F59E0B", "#38BDF8", "#34D399", "#F472B6", "#A78BFA", "#FB7185", "#2DD4BF", "#FACC15"]
-MODEL_CANDIDATES = [Path("best.pt"), Path("models/best.pt")]
+APP_DIR = Path(__file__).resolve().parent
+
+MODEL_CANDIDATES = [
+    APP_DIR / "best.pt",
+    APP_DIR / "models" / "best.pt"
+]
 
 st.markdown(
     f"""
